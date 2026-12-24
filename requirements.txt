@@ -1,0 +1,7 @@
+geopandas==1.2.1
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+rasterio==1.5.2
+ruff==0.17.8
+shapely==2.2.0

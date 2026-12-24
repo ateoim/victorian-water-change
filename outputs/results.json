@@ -1,0 +1,51 @@
+{
+  "crs": "EPSG:32755",
+  "pixel_size_m": [
+    20.0,
+    20.0
+  ],
+  "pixel_area_m2": 400.0,
+  "total_pixels": 967500,
+  "common_valid_pixels": 953903,
+  "excluded_pixels": 13597,
+  "valid_fraction": 0.98595,
+  "valid_footprint_km2": 381.5612,
+  "primary_threshold": 0.0,
+  "water_t1_km2": 77.8304,
+  "water_t2_km2": 72.7096,
+  "net_change_km2": -5.1208,
+  "net_change_pct": -6.58,
+  "water_gain_km2": 0.0768,
+  "water_loss_km2": 5.1976,
+  "sensitivity": [
+    {
+      "threshold": -0.05,
+      "water_t1_km2": 78.206,
+      "water_t2_km2": 73.112,
+      "net_change_km2": -5.094,
+      "gain_km2": 0.0824,
+      "loss_km2": 5.1764
+    },
+    {
+      "threshold": 0.0,
+      "water_t1_km2": 77.8304,
+      "water_t2_km2": 72.7096,
+      "net_change_km2": -5.1208,
+      "gain_km2": 0.0768,
+      "loss_km2": 5.1976
+    },
+    {
+      "threshold": 0.05,
+      "water_t1_km2": 77.4468,
+      "water_t2_km2": 72.3492,
+      "net_change_km2": -5.0976,
+      "gain_km2": 0.0796,
+      "loss_km2": 5.1772
+    }
+  ],
+  "control_valid_km2": 30.1128,
+  "control_change_km2": 0.0044,
+  "control_change_pct": 0.015,
+  "misaligned_1px_false_change_km2": 2.4964,
+  "note": "Visible water surface area only \u2014 not reservoir storage volume. No-data, cloud, and shadow pixels are masked and kept distinct from dry land."
+}

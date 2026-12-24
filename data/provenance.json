@@ -1,0 +1,76 @@
+{
+  "study": "Victorian Water Surface Change \u2014 Lake Eildon",
+  "stac_catalog": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "license": "Copernicus Sentinel Data Terms (open public data, ESA/European Union)",
+  "target_crs": "EPSG:32755",
+  "resolution_m": 20.0,
+  "grid_shape": [
+    900,
+    1075
+  ],
+  "bounds_projected_m": [
+    400460.0,
+    5876800.0,
+    421960.0,
+    5894800.0
+  ],
+  "aoi_wgs84": [
+    145.88,
+    -37.25,
+    146.12,
+    -37.09
+  ],
+  "control_wgs84": [
+    146.04,
+    -37.16,
+    146.1,
+    -37.11
+  ],
+  "scenes": {
+    "t1_2023_03_13": {
+      "product_id": "S2B_55HDU_20230313_0_L2A",
+      "datetime": "2023-03-13T00:17:22.914000Z",
+      "platform": "sentinel-2b",
+      "grid_code": "MGRS-55HDU",
+      "cloud_cover_pct": 0.030109,
+      "processing_baseline": "05.09",
+      "green_scale_offset": [
+        0.0001,
+        0.0
+      ],
+      "swir16_scale_offset": [
+        0.0001,
+        0.0
+      ],
+      "source_assets": {
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2023/3/S2B_55HDU_20230313_0_L2A/B03.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2023/3/S2B_55HDU_20230313_0_L2A/B11.tif",
+        "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2023/3/S2B_55HDU_20230313_0_L2A/SCL.tif"
+      },
+      "local_geotiff": "data\\t1_2023_03_13.tif"
+    },
+    "t2_2025_01_21": {
+      "product_id": "S2B_55HDU_20250121_0_L2A",
+      "datetime": "2025-01-21T00:17:19.328000Z",
+      "platform": "sentinel-2b",
+      "grid_code": "MGRS-55HDU",
+      "cloud_cover_pct": 0.604995,
+      "processing_baseline": "05.11",
+      "green_scale_offset": [
+        0.0001,
+        0.0
+      ],
+      "swir16_scale_offset": [
+        0.0001,
+        0.0
+      ],
+      "source_assets": {
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2025/1/S2B_55HDU_20250121_0_L2A/B03.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2025/1/S2B_55HDU_20250121_0_L2A/B11.tif",
+        "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DU/2025/1/S2B_55HDU_20250121_0_L2A/SCL.tif"
+      },
+      "local_geotiff": "data\\t2_2025_01_21.tif"
+    }
+  }
+}

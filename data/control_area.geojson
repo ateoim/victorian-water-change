@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "control_area",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32755" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Upland Control Box", "purpose": "unchanged_control_check" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 420088.745051898586098, 5886946.702362006530166 ], [ 420088.745051898586098, 5892545.917719301767647 ], [ 414705.08297863684129, 5892545.917719301767647 ], [ 414705.08297863684129, 5886946.702362006530166 ], [ 420088.745051898586098, 5886946.702362006530166 ] ] ] } }
+]
+}
